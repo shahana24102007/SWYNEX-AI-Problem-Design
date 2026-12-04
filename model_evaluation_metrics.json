@@ -1,0 +1,8 @@
+{
+    "original_accuracy": 0.9873333333333333,
+    "improved_accuracy": 0.9846666666666667,
+    "original_macro_f1": 0.6933797527389541,
+    "improved_macro_f1": 0.7353122466032693,
+    "original_weighted_f1": 0.9850687333256773,
+    "improved_weighted_f1": 0.9857936881838647
+}
