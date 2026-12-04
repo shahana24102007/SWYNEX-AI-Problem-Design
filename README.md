@@ -43,7 +43,7 @@ The improved model achieved a higher macro F1-score, indicating better overall p
 - `CCDB_Export_21_August_2026.zip` – Original dataset archive.
 - `model_evaluation_metrics.json` – Exported model evaluation metrics.
 - `SWYNEX_Internship_Report.pdf` – Detailed project report.
-- `Customer_Complaints_Classifier.ipynb` – Google Colab implementation notebook.
+- `Swynex.ipynb` – Google Colab implementation notebook.
 - `confusion_matrix.png` – Model evaluation visualization.
 
 ## 6. Setup and Execution
